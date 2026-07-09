@@ -1,0 +1,41 @@
+---
+	interface Props {
+	title: string;
+	description?: string;
+	}
+	const { title, description = "ZVTechworks provides web development and tech support services for small businesses." } = Astro.props;
+	import "../styles/global.css";
+	---
+	<!doctype html>
+	<html lang="en">
+	<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width" />
+	<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+	<meta name="description" content={description} />
+	<title>{title} | ZVTechworks</title>
+	</head>
+	<body>
+	<header class="site-header">
+	<div class="container header-inner">
+	<a href="/" class="logo">ZV<span>Techworks</span></a>
+	<nav class="main-nav">
+	<a href="/">Home</a>
+	<a href="/services">Services</a>
+	<a href="/about">About</a>
+	<a href="/contact" class="nav-cta">Contact</a>
+	</nav>
+	</div>
+	</header>
+	<main>
+	<slot />
+	</main>
+	<footer class="site-footer">
+	<div class="container footer-inner">
+	<p>&copy; {new Date().getFullYear()} ZVTechworks. All rights reserved.</p>
+	<p class="footer-note">Web Development &amp; Tech Support Services</p>
+	</div>
+	</footer>
+	</body>
+	</html>
+	

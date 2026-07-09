@@ -1,0 +1,47 @@
+---
+  import Layout from "../layouts/Layout.astro";
+
+  const services = [
+  {
+  title: "Web Design & Development",
+  description: "Custom-built websites using modern tools, designed to match your brand and turn visitors into customers."
+  },
+  {
+  title: "Website Maintenance & Hosting",
+  description: "Regular updates, security patches, backups, and uptime monitoring so you never have to worry about your site going down."
+  },
+  {
+  title: "Tech Support & Troubleshooting",
+  description: "Remote and on-site support for slow computers, network issues, printer problems, and everyday IT headaches."
+  },
+  {
+  title: "Cloud & Email Setup",
+  description: "Help migrating to cloud storage, setting up business email, and configuring collaboration tools for your team."
+  },
+  {
+  title: "Data Backup & Security",
+  description: "Protect your business with reliable backup solutions and basic security hardening for devices and accounts."
+  },
+  {
+  title: "Consulting",
+  description: "Not sure what you need? We will assess your current setup and recommend practical, budget-friendly solutions."
+  }
+  ];
+  ---
+  <Layout title="Services" description="Web development and tech support services offered by ZVTechworks.">
+  <section class="section">
+  <div class="container">
+  <h1>Our Services</h1>
+  <p class="lead">From building your website to fixing your printer, ZVTechworks covers the technology needs of small businesses and individuals.</p>
+  <div class="grid grid-2">
+  {services.map((service) => (
+  <div class="card">
+  <h3>{service.title}</h3>
+  <p>{service.description}</p>
+  </div>
+  ))}
+  </div>
+  </div>
+  </section>
+  </Layout>
+  

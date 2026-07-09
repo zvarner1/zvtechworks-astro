@@ -1,0 +1,37 @@
+---
+  import Layout from "../layouts/Layout.astro";
+  ---
+  <Layout title="Contact" description="Get in touch with ZVTechworks for web development and tech support.">
+  <section class="section">
+  <div class="container narrow">
+  <h1>Contact Us</h1>
+  <p class="lead">Have a project in mind or an IT issue that needs fixing? Send us a message.</p>
+
+  <div class="contact-grid">
+  <form class="contact-form" name="contact">
+  <label>
+  Name
+  <input type="text" name="name" required />
+  </label>
+  <label>
+  Email
+  <input type="email" name="email" required />
+  </label>
+  <label>
+  How can we help?
+  <textarea name="message" rows="5" required></textarea>
+  </label>
+  <button type="submit" class="btn btn-primary">Send Message</button>
+  </form>
+
+  <div class="contact-info">
+  <h3>Contact Details</h3>
+  <p>Email: <a href="mailto:hello@zvtechworks.com">hello@zvtechworks.com</a></p>
+  <p>Phone: (555) 555-5555</p>
+  <p>Hours: Mon&ndash;Fri, 9am&ndash;5pm</p>
+  </div>
+  </div>
+  </div>
+  </section>
+  </Layout>
+  

@@ -2,7 +2,9 @@
   "content": "src/assets",
   "media": "src/assets",
   "public": "public",
-  "configs": [],
+  "configs": [
+    ".sitepins"
+  ],
   "custom-commit": false,
   "arrangement": []
 }
